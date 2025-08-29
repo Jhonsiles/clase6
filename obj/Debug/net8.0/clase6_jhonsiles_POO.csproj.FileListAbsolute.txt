@@ -1,0 +1,14 @@
+C:\Users\Alumno\Desktop\clase6_jhonsiles_POO\bin\Debug\net8.0\clase6_jhonsiles_POO.exe
+C:\Users\Alumno\Desktop\clase6_jhonsiles_POO\bin\Debug\net8.0\clase6_jhonsiles_POO.deps.json
+C:\Users\Alumno\Desktop\clase6_jhonsiles_POO\bin\Debug\net8.0\clase6_jhonsiles_POO.runtimeconfig.json
+C:\Users\Alumno\Desktop\clase6_jhonsiles_POO\bin\Debug\net8.0\clase6_jhonsiles_POO.dll
+C:\Users\Alumno\Desktop\clase6_jhonsiles_POO\bin\Debug\net8.0\clase6_jhonsiles_POO.pdb
+C:\Users\Alumno\Desktop\clase6_jhonsiles_POO\obj\Debug\net8.0\clase6_jhonsiles_POO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alumno\Desktop\clase6_jhonsiles_POO\obj\Debug\net8.0\clase6_jhonsiles_POO.AssemblyInfoInputs.cache
+C:\Users\Alumno\Desktop\clase6_jhonsiles_POO\obj\Debug\net8.0\clase6_jhonsiles_POO.AssemblyInfo.cs
+C:\Users\Alumno\Desktop\clase6_jhonsiles_POO\obj\Debug\net8.0\clase6_jhonsiles_POO.csproj.CoreCompileInputs.cache
+C:\Users\Alumno\Desktop\clase6_jhonsiles_POO\obj\Debug\net8.0\clase6_jhonsiles_POO.dll
+C:\Users\Alumno\Desktop\clase6_jhonsiles_POO\obj\Debug\net8.0\refint\clase6_jhonsiles_POO.dll
+C:\Users\Alumno\Desktop\clase6_jhonsiles_POO\obj\Debug\net8.0\clase6_jhonsiles_POO.pdb
+C:\Users\Alumno\Desktop\clase6_jhonsiles_POO\obj\Debug\net8.0\clase6_jhonsiles_POO.genruntimeconfig.cache
+C:\Users\Alumno\Desktop\clase6_jhonsiles_POO\obj\Debug\net8.0\ref\clase6_jhonsiles_POO.dll
